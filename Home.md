@@ -5,3 +5,6 @@ Welcome to the Mascota-Android wiki!
 <br>
 
 ## 목차
+
+- [1. Git 사용법](/TeamMascota/Mascota-Android/wiki/1.-Git-사용법)
+- [2. Android Coding Convention](/TeamMascota/Mascota-Android/wiki/2.-Android-Coding-Convention)
